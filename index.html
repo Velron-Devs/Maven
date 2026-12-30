@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velron Devs Maven</title>
+<meta name="description" content="Maven repository of the Minecraft mods of Velron Devs: Applied Energistics 2 and GuideME Community Edition.">
+<style>
+  :root {
+    /* Scrollbars and form controls follow the theme too. */
+    color-scheme: light dark;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1d2127;
+    --muted: #5b6370;
+    --border: #dde1e6;
+    --code-bg: #eef1f4;
+    --accent: #2f6fd6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --card: #1c2026;
+      --text: #e4e7eb;
+      --muted: #9aa3ad;
+      --border: #2c323a;
+      --code-bg: #242a31;
+      --accent: #7aa7f0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  /* Wide enough for a whole dependency line, versions included. */
+  main { max-width: 880px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 12px; }
+  h3 { font-size: 1.05rem; margin: 0; }
+  p { margin: 8px 0; }
+  .lead { color: var(--muted); margin-bottom: 0; }
+  a { color: var(--accent); }
+  pre, code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 0.9rem; }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin: 8px 0;
+    overflow-x: auto;
+  }
+  .mod {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .mod header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .links { font-size: 0.9rem; }
+  .versions { color: var(--muted); font-size: 0.9rem; }
+  .minecraft { display: block; margin: 12px 0 0; font-size: 0.9rem; }
+  .minecraft[hidden] { display: none; }
+  select { font: inherit; padding: 4px 6px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Velron Devs Maven</h1>
+  <p class="lead">Maven repository of the Minecraft mods of
+    <a href="https://github.com/Velron-Devs">Velron Devs</a>, for addons and other mods that use them.</p>
+
+  <h2>Using it</h2>
+  <p>Add the repository to your <code>build.gradle</code>:</p>
+  <pre>repositories {
+    maven {
+        url = "https://velron-devs.github.io/Maven/"
+        content { includeGroup "io.github.velron-devs" }
+    }
+}</pre>
+  <p>Then depend on the artifact for your loader, below. A version names the Minecraft version it is for
+    too, such as <code>22.0.1+mc1.21.1</code>.</p>
+
+  <h2>Mods</h2>
+  <label class="minecraft" id="minecraft" hidden>Minecraft <select id="minecraft-version"></select></label>
+
+  <section class="mod" id="ae2">
+    <header>
+      <h3>Applied Energistics 2 Community Edition</h3>
+      <span class="links"><a href="https://github.com/Velron-Devs/Applied-Energistics-2-CE">Source</a></span>
+    </header>
+    <p>An unofficial fork of <a href="https://github.com/AppliedEnergistics/Applied-Energistics-2">Applied Energistics 2</a>.
+      <code>:api</code> is only the API, to compile against. The whole mod needs GuideME Community Edition to run.
+      The mod id is <code>ae2</code>, the same as the official one: only one of the two can be installed.</p>
+    <pre>dependencies {
+    // NeoForge, only the API
+    compileOnly "io.github.velron-devs:ae2-neoforge:&lt;version&gt;:api"
+    // NeoForge, the whole mod
+    runtimeOnly "io.github.velron-devs:ae2-neoforge:&lt;version&gt;"
+    // Fabric (Loom), only the API
+    modCompileOnly "io.github.velron-devs:ae2-fabric:&lt;version&gt;:api"
+    // Fabric (Loom), the whole mod
+    modLocalRuntime "io.github.velron-devs:ae2-fabric:&lt;version&gt;"
+}</pre>
+    <p class="versions"></p>
+  </section>
+
+  <section class="mod" id="guideme">
+    <header>
+      <h3>GuideME Community Edition</h3>
+      <span class="links"><a href="https://github.com/Velron-Devs/GuideME-Community-Edition">Source</a></span>
+    </header>
+    <p>An unofficial fork of <a href="https://github.com/AppliedEnergistics/GuideME">GuideME</a>, for mods with an
+      in-game guide. The mod id is <code>guideme</code>, the same as the official one: only one of the two can be
+      installed.</p>
+    <pre>dependencies {
+    // NeoForge
+    implementation "io.github.velron-devs:guideme-neoforge:&lt;version&gt;"
+    // Fabric (Loom)
+    modImplementation "io.github.velron-devs:guideme-fabric:&lt;version&gt;"
+    // A multiloader mod's common/
+    compileOnly "io.github.velron-devs:guideme-common:&lt;version&gt;"
+}</pre>
+    <p class="versions"></p>
+  </section>
+
+  <footer>
+    The files live in <a href="https://github.com/Velron-Devs/Maven">Velron-Devs/Maven</a>.
+  </footer>
+</main>
+
+<script>
+  // The newest version of each artifact for the chosen Minecraft version, from
+  // the repository's own maven-metadata.xml. Without JavaScript, or if a file
+  // cannot be read, the page keeps the <version> placeholder above.
+  const GROUP = "io.github.velron-devs";
+  const ARTIFACTS = {
+    ae2: [
+      ["NeoForge, only the API", "compileOnly", "ae2-neoforge", ":api"],
+      ["NeoForge, the whole mod", "runtimeOnly", "ae2-neoforge", ""],
+      ["Fabric (Loom), only the API", "modCompileOnly", "ae2-fabric", ":api"],
+      ["Fabric (Loom), the whole mod", "modLocalRuntime", "ae2-fabric", ""],
+    ],
+    guideme: [
+      ["NeoForge", "implementation", "guideme-neoforge", ""],
+      ["Fabric (Loom)", "modImplementation", "guideme-fabric", ""],
+      ["A multiloader mod's common/", "compileOnly", "guideme-common", ""],
+    ],
+  };
+  const minecraftOf = version => version.split("+mc")[1] || "";
+  const unique = list => [...new Set(list)];
+
+  // In the order they were published, oldest first.
+  async function versionsOf(artifact) {
+    const response = await fetch(`${GROUP.replaceAll(".", "/")}/${artifact}/maven-metadata.xml`, { cache: "no-cache" });
+    if (!response.ok) throw new Error(`${artifact}: ${response.status}`);
+    const xml = new DOMParser().parseFromString(await response.text(), "application/xml");
+    return [...xml.querySelectorAll("versioning > versions > version")].map(v => v.textContent);
+  }
+
+  (async () => {
+    const found = {};
+    await Promise.all(unique(Object.values(ARTIFACTS).flat().map(line => line[2])).map(async artifact => {
+      try { found[artifact] = await versionsOf(artifact); } catch (e) { found[artifact] = []; }
+    }));
+    const all = unique(Object.values(found).flat());
+    if (!all.length) return;
+
+    const select = document.getElementById("minecraft-version");
+    const minecraftVersions = unique(all.map(minecraftOf))
+      .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+    select.replaceChildren(...minecraftVersions.map(v => new Option(v, v)));
+    document.getElementById("minecraft").hidden = minecraftVersions.length < 2;
+
+    function show() {
+      const matching = list => list.filter(v => minecraftOf(v) === select.value);
+      for (const [mod, artifacts] of Object.entries(ARTIFACTS)) {
+        const lines = artifacts.map(([label, configuration, artifact, classifier]) =>
+          `    // ${label}\n    ${configuration} "${GROUP}:${artifact}:${matching(found[artifact]).at(-1) || "<version>"}${classifier}"`);
+        const versions = matching(unique(artifacts.flatMap(([, , artifact]) => found[artifact])));
+        const section = document.getElementById(mod);
+        section.querySelector("pre").textContent = `dependencies {\n${lines.join("\n")}\n}`;
+        section.querySelector(".versions").textContent = versions.length
+          ? `Versions: ${versions.reverse().join(", ")}`
+          : `No versions for Minecraft ${select.value} yet.`;
+      }
+    }
+    select.addEventListener("change", show);
+    show();
+  })();
+</script>
+</body>
+</html>

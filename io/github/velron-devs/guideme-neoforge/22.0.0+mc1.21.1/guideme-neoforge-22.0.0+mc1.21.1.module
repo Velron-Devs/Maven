@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.velron-devs",
+    "module": "guideme-neoforge",
+    "version": "22.0.0+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "guideme-neoforge-22.0.0+mc1.21.1.jar",
+          "url": "guideme-neoforge-22.0.0+mc1.21.1.jar",
+          "size": 4724127,
+          "sha512": "67103c30545ca1b8d5cbacd9915cac56b72c59d29dd010d8fb0b939345dc8ee1a86c574d8122158c5d51644fc7defda5909a6578d1d1ceede38cb9ffb2f24a01",
+          "sha256": "4b73958458c6f07880444eb17df482a4363bc6765dcdb32858626e8310049815",
+          "sha1": "ae1424071502ec81d6d8d76e7f3ba312296d57cf",
+          "md5": "3b08b3811a88292af44fb8860131261c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-neoforge-22.0.0+mc1.21.1.jar",
+          "url": "guideme-neoforge-22.0.0+mc1.21.1.jar",
+          "size": 4724127,
+          "sha512": "67103c30545ca1b8d5cbacd9915cac56b72c59d29dd010d8fb0b939345dc8ee1a86c574d8122158c5d51644fc7defda5909a6578d1d1ceede38cb9ffb2f24a01",
+          "sha256": "4b73958458c6f07880444eb17df482a4363bc6765dcdb32858626e8310049815",
+          "sha1": "ae1424071502ec81d6d8d76e7f3ba312296d57cf",
+          "md5": "3b08b3811a88292af44fb8860131261c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-neoforge-22.0.0+mc1.21.1-sources.jar",
+          "url": "guideme-neoforge-22.0.0+mc1.21.1-sources.jar",
+          "size": 378753,
+          "sha512": "9127252f7160a069d1ea29c86af7dadf48ea00775596192836ca79534f0d9614fa0888f0e3d440be79f3a95ce00bde18b8c49bea7a89c5acdf58cfce02f66ee4",
+          "sha256": "ba56eea7f2c5f3b9bc91bc91d73b37d024480a1dceb353ceba8caeb080dbd5ed",
+          "sha1": "6be0d683de8b631b996760a955040430504e61bd",
+          "md5": "9858a0a4fb7552e62f92f926fd5b1ec6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-neoforge-22.0.0+mc1.21.1-javadoc.jar",
+          "url": "guideme-neoforge-22.0.0+mc1.21.1-javadoc.jar",
+          "size": 977680,
+          "sha512": "3f0f94a7f9605a12b094aedd48ff32f20ca2a449b9a66f52b0cd536fad3d332c0fd071fdedb19825a203a17d27c5ce63881c419f8cdd7907f6107d5a88aaa10c",
+          "sha256": "0b26b9dd86f0aef81ace3f2cf14d5333cf660f7e60e6f2e6b10c698ee6c87b8f",
+          "sha1": "c75f1e18f01b3c6bc8092884743d3ddd97829192",
+          "md5": "3aef3ee2f8edf0daf0af84ded99c084d"
+        }
+      ]
+    }
+  ]
+}

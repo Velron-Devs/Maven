@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.velron-devs",
+    "module": "guideme-fabric",
+    "version": "22.0.1+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "guideme-fabric-22.0.1+mc1.21.1.jar",
+          "url": "guideme-fabric-22.0.1+mc1.21.1.jar",
+          "size": 4908901,
+          "sha512": "61d8db779b922be162cd61b6f862949a231fe309ebcf6effcd9a227c9dd127e8b0ebe316c677b1a1ab1a243f58794c00d118fa52b96d94059bb7955b04c22ef6",
+          "sha256": "009588b887b612e46703391a719fae68e6b6a2f733bfe19c36966efa63d5f911",
+          "sha1": "2296bdcb4df7d6155087e70fd838899ca6b7395f",
+          "md5": "65e7f30d6fbf357366892a841d03b0a1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-fabric-22.0.1+mc1.21.1.jar",
+          "url": "guideme-fabric-22.0.1+mc1.21.1.jar",
+          "size": 4908901,
+          "sha512": "61d8db779b922be162cd61b6f862949a231fe309ebcf6effcd9a227c9dd127e8b0ebe316c677b1a1ab1a243f58794c00d118fa52b96d94059bb7955b04c22ef6",
+          "sha256": "009588b887b612e46703391a719fae68e6b6a2f733bfe19c36966efa63d5f911",
+          "sha1": "2296bdcb4df7d6155087e70fd838899ca6b7395f",
+          "md5": "65e7f30d6fbf357366892a841d03b0a1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-fabric-22.0.1+mc1.21.1-sources.jar",
+          "url": "guideme-fabric-22.0.1+mc1.21.1-sources.jar",
+          "size": 386324,
+          "sha512": "390fba89008ac15cccb9e19f1f20118141abc805673bfba49e1ad1eafa25724a37d8443e7067862b41a7a8cac24f983f11298032cd028f41d0e569370e11aa4e",
+          "sha256": "ad0712414c40723d86695ca72527723b754148b66f9d6c967998546895d8aedc",
+          "sha1": "358cb691802e382774c12e9888f3411061a9d4b6",
+          "md5": "471c63012ff857ebcf95f23fd0e864fd"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "guideme-fabric-22.0.1+mc1.21.1-javadoc.jar",
+          "url": "guideme-fabric-22.0.1+mc1.21.1-javadoc.jar",
+          "size": 976890,
+          "sha512": "eb7d9374830d0b79adcff29654db88b050a47e998ab3eab8e0855861ce42836f46bbc953c82c22e6f726876ad06cfdd7f4ad62bfd4c92ce6229201f1fa06aa6e",
+          "sha256": "a29632bf8de6942f047ce04b6744134a05a27d2dd6531596fb04a0bd88cf9109",
+          "sha1": "a1bbe8fd63225fac6d88e40e16d0dc5e114cc1e8",
+          "md5": "a2f7a65d6df988a5d4d1d55d6f9e6fb6"
+        }
+      ]
+    }
+  ]
+}
