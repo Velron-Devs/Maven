@@ -1,0 +1,113 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.velron-devs",
+    "module": "ae2-neoforge",
+    "version": "21.1.1+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ae2-neoforge-21.1.1+mc1.21.1.jar",
+          "url": "ae2-neoforge-21.1.1+mc1.21.1.jar",
+          "size": 21707978,
+          "sha512": "a215cd7f8e0d7bbb9d26d5fc1167846cf85ef37080c84d2f732126be6111e8e7acfb78e34c1ea4c665d43f1dee9cda02d69ced4c80b35b6cc8c50b1a05705d08",
+          "sha256": "a34f22623d8f234f6e680bb9555294ea812aee438ce2565846e13607788acdfc",
+          "sha1": "015560e4030b80f06d90e2c446f977a185da75a2",
+          "md5": "322945598cabe650462e026521442214"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.velron-devs",
+          "module": "guideme-neoforge",
+          "version": {
+            "requires": "22.0.1+mc1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ae2-neoforge-21.1.1+mc1.21.1.jar",
+          "url": "ae2-neoforge-21.1.1+mc1.21.1.jar",
+          "size": 21707978,
+          "sha512": "a215cd7f8e0d7bbb9d26d5fc1167846cf85ef37080c84d2f732126be6111e8e7acfb78e34c1ea4c665d43f1dee9cda02d69ced4c80b35b6cc8c50b1a05705d08",
+          "sha256": "a34f22623d8f234f6e680bb9555294ea812aee438ce2565846e13607788acdfc",
+          "sha1": "015560e4030b80f06d90e2c446f977a185da75a2",
+          "md5": "322945598cabe650462e026521442214"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ae2-neoforge-21.1.1+mc1.21.1-sources.jar",
+          "url": "ae2-neoforge-21.1.1+mc1.21.1-sources.jar",
+          "size": 9897993,
+          "sha512": "d957a2f4562bb48924a20cb9e20f7fd919ff094d42e615e5065e28693dd7338f7f44bfb97e3c96bcf8a7fb5113cb72a482dffef4c8558ff243816ab0422c4542",
+          "sha256": "6d39b20799c3de7323036a5cee5b796afb0abecefa5d81bc67f5fb35dccf0afc",
+          "sha1": "2eb6bdfb93712cd7be0058ccbef4810386a335f6",
+          "md5": "3bd26d534d6a2256e695e41a7ee98b81"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ae2-neoforge-21.1.1+mc1.21.1-javadoc.jar",
+          "url": "ae2-neoforge-21.1.1+mc1.21.1-javadoc.jar",
+          "size": 1185494,
+          "sha512": "c0ff30f806a79d04d93226fd6dd1650a1e95db30d5127873df73b1872c2ee5b0a4443d37bbda67a23c7d14e5475d5edaffd057fd5060044b9c1d5d7916a9f22d",
+          "sha256": "fce9e43999c6b779361d7b7a8263051db8ed7f478cbced56f264d368f87c13f7",
+          "sha1": "ecf6eeea03904ec6b75293b34d03dd05f7f80c8d",
+          "md5": "a28e1c38dc55fd6a36ff048a6088a496"
+        }
+      ]
+    }
+  ]
+}
